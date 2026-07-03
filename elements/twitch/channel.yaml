@@ -1,0 +1,1 @@
+START_WATCHING_BUTTON: "//button[contains(@data-a-target, 'start-watching-button')]"

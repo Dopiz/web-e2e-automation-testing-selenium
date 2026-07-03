@@ -1,0 +1,7 @@
+# Single source of truth for Ruff. Do not re-declare [tool.ruff] in pyproject.toml —
+# when ruff.toml exists, Ruff silently ignores the pyproject section.
+line-length = 120
+
+[lint]
+# Pyflakes (F), pycodestyle (E), isort (I), and pytest-style (PT) rules
+select = ["E", "F", "I", "PT"]

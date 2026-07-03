@@ -1,0 +1,15 @@
+test_search_by_term:
+  - keyword: "StarCraft II"
+    description: "Search by term 'StarCraft II' and play a channel video"
+    is_skip: false
+
+test_search_by_category:
+  - keyword: "StarCraft II"
+    description: "Search category 'StarCraft II' and play a channel video"
+    is_skip: false
+
+  - keyword: "invalidCategory"
+    description: "Search category 'invalidCategory' and play a channel video"
+    is_skip: false
+    is_xfail: true
+    xfail_reason: "Intentional failure to demo failure artifacts in the Allure report"

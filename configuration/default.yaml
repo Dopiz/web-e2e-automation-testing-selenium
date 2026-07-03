@@ -1,0 +1,32 @@
+# Base configuration. Every value here is a default that is inherited as-is.
+# An environment file (e.g. staging.yaml, selected via --env) is deep-merged on top and overrides only the keys it defines.
+
+# Highest precedence: any TEST_* environment variable overrides a value at runtime.
+# Mapping rule: drop the TEST_ prefix, each "__" (double underscore) descends one nesting level.
+# Examples:
+#   TEST_TWITCH__ENTRY_URL=https://m.twitch.tv/          ->   twitch.entry_url
+#   TEST_BROWSER__RESPONSIVE__USER_AGENT="Mozilla/..."   ->   browser.responsive.user_agent
+
+browser:
+  # Max seconds an explicit wait polls for an element before raising TimeoutException
+  element_wait_timeout: 5
+
+  # Used only for desktop runs (no --device)
+  window_size:
+    width: 1920
+    height: 1080
+
+  # Responsive viewport. Used when --device="responsive"
+  # or when the given --device name is not a Chrome DevTools preset: emulate these window size instead of failing.
+  responsive:
+    width: 412
+    height: 915
+    pixel_ratio: 3.0
+    user_agent: >-
+      Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X)
+      AppleWebKit/605.1.15 (KHTML, like Gecko)
+      Version/15.0 Mobile/15E148 Safari/604.1
+
+twitch:
+  entry_url: "https://m.twitch.tv/"
+  directory_url: "https://m.twitch.tv/directory"

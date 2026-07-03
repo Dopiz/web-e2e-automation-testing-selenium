@@ -1,0 +1,2 @@
+browser:
+  element_wait_timeout: 10

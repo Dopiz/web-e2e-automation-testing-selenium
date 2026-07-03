@@ -1,0 +1,4 @@
+CHANNELS_BUTTON: "//a[@role='tab' and contains(@href, 'channels')]"
+
+CHANNELS: "//div[@role='list']//button//img[@class='tw-image']"
+STREAMERS: "//div[@role='list']//a//div[contains(@class, 'ScAvatar')]"

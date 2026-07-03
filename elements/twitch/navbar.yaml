@@ -1,0 +1,4 @@
+ROOT_PAGE_BUTTON: "//a[@href='/']"
+DIRECTORY_PAGE_BUTTON: "//a[@href='/directory']"
+ACTIVITY_PAGE_BUTTON: "//a[@href='/activity']"
+HOME_PAGE_BUTTON: "//a[@href='/home']"

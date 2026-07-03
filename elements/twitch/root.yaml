@@ -1,0 +1,3 @@
+# "Proceed" button on the cookie / advertising consent banner.
+# Scoped to the stable data-a-target container; class names are styled-components hashes and change on rebuild.
+ACCEPT_COOKIES_BUTTON: "//div[@data-a-target='consent-banner']//button[contains(normalize-space(.), 'Proceed')]"
